@@ -41,7 +41,7 @@
           "title": "Occupancy Data",
           "targets": [
             {
-              "rawSql": "SELECT o.timestamp, o.occupancy_count, c.name AS camera_name FROM public.occupancy o JOIN public.camera c ON o.camera_id = c.id;",
+              "rawSql": "SELECT o.timestamp, o.occupancy, c.name AS camera_name FROM public.occupancy_data o JOIN public.camera c ON o.camera_id = c.id;",
               "format": "table"
             }
           ]
